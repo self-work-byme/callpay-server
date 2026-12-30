@@ -25,6 +25,8 @@ export const AD_PLACEMENTS = [
   "call_logs",
   "add_contact",
   "contact_detail",
+  "in_call_top",
+  "in_call_bottom",
 ] as const;
 
 export type AdPlacement = (typeof AD_PLACEMENTS)[number];
